@@ -27,7 +27,11 @@ var games=[
 ["5","🔍","ENCUENTRA LOS OBJETOS EN NAVIDAD {E}","",["🎁","x_regalo"],"https://www.digipuzzle.net/minigames/pictureinpicture/pictureinpicture_christmas.htm?language=spanish&linkback=../../es/juegoseducativos/navidad/index.htm"],
 ["6","🔔","UNE LOS PUNTOS DE NAVIDAD","",null,"https://www.digipuzzle.net/christmas/gingerbread/puzzles/lines.htm?language=spanish&linkback=../../../es/juegoseducativos/navidad/index.htm"],
 ["7","🎄","MEMOTEST DE NAVIDAD {E}","",["✨","x_spark"],"https://wordwall.net/play/7191/309/988"],
-["8","🎨","PÁGINAS DE NAVIDAD PARA COLOREAR","",null,"https://www.cokitos.com/paginas-de-navidad-para-colorear/play/"]
+["8","🎨","PÁGINAS DE NAVIDAD PARA COLOREAR","",null,"https://www.cokitos.com/paginas-de-navidad-para-colorear/play/"],
+["9","🎲","DOMINÓ DE NAVIDAD","",null,"https://www.cokitos.com/domino-de-navidad-para-ninos/play/"],
+["10","🛷","LIBERAR A PAPÁ NOEL","",null,"https://www.cokitos.com/desbloquear-a-papa-noel/play/"],
+["11","🐱","ROMPECABEZAS EL GATO EN VACACIONES","",null,"https://im-a-puzzle.com/share/4fc7c446237ccc3"],
+["12","🍬","NAVIDAD CRUSH","",null,"https://arbolabc.com/juegos-de-navidad/navidad-crush"]
 ];
 
 var g=document.getElementById("grid");
